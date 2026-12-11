@@ -1,6 +1,6 @@
 <h1>Raphael Laureano</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2800&pause=1400&color=8B949E&vCenter=true&width=460&height=24&lines=%3E+agentes+de+IA+em+produ%C3%A7%C3%A3o;%3E+ERP+usado+por+100%2B+empresas;%3E+TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+PostgreSQL;%3E+o+modelo+conversa%2C+o+c%C3%B3digo+decide" alt="agentes de IA em produção">
+<picture><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2800&pause=1400&color=8B949E&vCenter=true&width=460&height=24&lines=%3E+agentes+de+IA+em+produ%C3%A7%C3%A3o;%3E+ERP+usado+por+100%2B+empresas;%3E+TypeScript+%C2%B7+Node.js+%C2%B7+React+%C2%B7+PostgreSQL;%3E+o+modelo+conversa%2C+o+c%C3%B3digo+decide" alt="agentes de IA em produção"></picture>
 
 **Engenheiro de Software · IA aplicada e automação** · Goiás, Brasil
 
@@ -22,7 +22,7 @@ Construo sistemas que rodam em produção para pequenas e médias empresas brasi
 
 ### O que estou construindo
 
-<img src="assets/chamalia-logo.svg" width="22" align="top" alt=""> **[Chama Lia](https://github.com/Fael-boop/chamalia)** · projeto próprio · [chamalia.com.br](https://chamalia.com.br)
+<a href="https://github.com/Fael-boop/chamalia"><img src="assets/chamalia-logo.svg" width="22" align="top" alt="Chama Lia"></a> **[Chama Lia](https://github.com/Fael-boop/chamalia)** · projeto próprio · [chamalia.com.br](https://chamalia.com.br)
 
 Atendente virtual no WhatsApp para salões, clínicas e barbearias. Agenda, remarca e cancela horários sozinha, manda lembrete na véspera e passa a conversa para a equipe quando não deve decidir. Por trás, um agente de IA com 9 ferramentas e travas no código e no banco que impedem dois clientes no mesmo horário.
 
@@ -63,7 +63,7 @@ Responsável pelo desenvolvimento, pela infraestrutura e pelo suporte técnico. 
 
 ### Contribuições
 
-<img src="https://streak-stats.demolab.com?user=Fael-boop&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
+<picture><img src="https://streak-stats.demolab.com?user=Fael-boop&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições"></picture>
 
 <details>
 <summary><b>English</b></summary>
