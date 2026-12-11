@@ -9,7 +9,7 @@ Construo sistemas que rodam em produção para pequenas e médias empresas brasi
 <p>
   <a href="https://fael-boop.github.io/"><img src="assets/btn-portfolio.svg" height="40" alt="Portfólio"></a>&nbsp;
   <a href="https://linkedin.com/in/raphael-laureano"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:raphael.laureano6@gmail.com"><img src="assets/btn-email.svg" height="40" alt="E-mail: raphael.laureano6@gmail.com"></a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=raphael.laureano6@gmail.com"><img src="assets/btn-email.svg" height="40" alt="E-mail: raphael.laureano6@gmail.com"></a>
 </p>
 
 ### Em números (ago–dez/2026)
@@ -22,11 +22,17 @@ Construo sistemas que rodam em produção para pequenas e médias empresas brasi
 
 ### O que estou construindo
 
-**[Chama Lia](https://github.com/Fael-boop/chamalia)** · projeto próprio · [chamalia.com.br](https://chamalia.com.br)
+<img src="assets/chamalia-logo.svg" width="22" align="top" alt=""> **[Chama Lia](https://github.com/Fael-boop/chamalia)** · projeto próprio · [chamalia.com.br](https://chamalia.com.br)
 
 Atendente virtual no WhatsApp para salões, clínicas e barbearias. Agenda, remarca e cancela horários sozinha, manda lembrete na véspera e passa a conversa para a equipe quando não deve decidir. Por trás, um agente de IA com 9 ferramentas e travas no código e no banco que impedem dois clientes no mesmo horário.
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,react,postgres,vitest,docker" height="34" alt="TypeScript, Node.js, React, PostgreSQL, Vitest, Docker">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lia-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/lia-light.svg">
+  <img src="assets/lia-dark.svg" alt="TypeScript, Node.js, Claude, PostgreSQL, React, Vitest, Docker">
+</picture>
+</p>
 
 **Sefácil** · ERP em nuvem multiempresa · código privado
 
@@ -35,13 +41,25 @@ Responsável pelo desenvolvimento, pela infraestrutura e pelo suporte técnico. 
 - **Leitura de documentos com visão**: uma nota antiga em PDF ou foto preenche o cadastro fiscal.
 - **Migração do banco de produção** para um cluster PostgreSQL próprio de alta disponibilidade, em provedores diferentes, sem parar os clientes.
 
-<img src="https://skillicons.dev/icons?i=react,ts,supabase,deno,postgres,cloudflare,linux" height="34" alt="React, TypeScript, Supabase, Deno, PostgreSQL, Cloudflare, Linux">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sefacil-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sefacil-light.svg">
+  <img src="assets/sefacil-dark.svg" alt="React, TypeScript, Supabase, Deno, PostgreSQL, Cloudflare, Linux">
+</picture>
+</p>
 
 ### Stack
 
-<img src="https://skillicons.dev/icons?i=ts,js,nodejs,deno,react,nextjs,tailwind,postgres,supabase,docker,linux,cloudflare,vercel,vitest,git&perline=8" alt="TypeScript, JavaScript, Node.js, Deno, React, Next.js, Tailwind, PostgreSQL, Supabase, Docker, Linux, Cloudflare, Vercel, Vitest, Git">
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-dark.svg" alt="TypeScript, JavaScript, Node.js, Deno, React, Next.js, Tailwind, PostgreSQL, Supabase, Docker, Linux, Cloudflare, Vercel, Vitest, Git, Claude">
+</picture>
+</p>
 
-**IA aplicada:** agentes com LLM (Claude / Anthropic SDK), tool calling, saída estruturada, prompt caching, roteamento de modelos, visão, transcrição de áudio, MCP e medição de custo por conversa.
+**IA aplicada:** agentes com LLM, tool calling, saída estruturada, prompt caching, roteamento de modelos, visão, transcrição de áudio, MCP e medição de custo por conversa.
 
 ### Contribuições
 
