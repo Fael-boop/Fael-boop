@@ -45,7 +45,7 @@ Responsável pelo desenvolvimento, pela infraestrutura e pelo suporte técnico. 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/sefacil-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/sefacil-light.svg">
-  <img src="assets/sefacil-dark.svg" alt="React, TypeScript, Supabase, Deno, PostgreSQL, Cloudflare, Linux">
+  <img src="assets/sefacil-dark.svg" alt="React, TypeScript, Supabase, Deno, PostgreSQL, AWS, Cloudflare, Linux">
 </picture>
 </p>
 
@@ -55,7 +55,7 @@ Responsável pelo desenvolvimento, pela infraestrutura e pelo suporte técnico. 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-dark.svg" alt="TypeScript, JavaScript, Node.js, Deno, React, Next.js, Tailwind, PostgreSQL, Supabase, Docker, Linux, Cloudflare, Vercel, Vitest, Git, Claude">
+  <img src="assets/stack-dark.svg" alt="TypeScript, JavaScript, Node.js, Deno, React, Next.js, Tailwind, PostgreSQL, Supabase, Docker, Linux, Cloudflare, Vercel, Vitest, Git, AWS, API REST, Claude">
 </picture>
 </p>
 
